@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 Test case 1
-=======
-Test case 1
->>>>>>> 14b09092600332556f7b1385de424188ed52370a
+
 
 Test case 2
